@@ -1,6 +1,6 @@
 <script setup>
 const profile = {
-  name: '你的姓名',
+  name: '小明',
   target: '目标岗位 / 目标方向',
   phone: '138-0000-0000',
   email: 'yourname@example.com',
